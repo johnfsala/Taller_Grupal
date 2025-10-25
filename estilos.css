@@ -64,3 +64,23 @@
     .menu.show {
       display: block;
     }
+
+    img {
+    width: 32px;  
+    height: 32px; 
+ margin:  5px; 
+
+}
+a{
+     width: 2px;  
+    height: 2px; 
+ margin:  5px; 
+
+}
+footer{
+    display: flex;
+}
+.nelson {
+    display: flex;
+    gap: 290px;
+}
